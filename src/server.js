@@ -1,3 +1,5 @@
 import app from './app.js';
 
-app.listen(3001, () => console.log('Application is running on port 3001'));
+import './database/index.js';
+
+app.listen(3001, () =>  console.log('Application is running on port 3001'));
